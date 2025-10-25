@@ -1,0 +1,27 @@
+{
+  "name": "my-game",
+  "version": "1.0.0",
+  "description": "A simple game built with TypeScript and Webpack.",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "webpack",
+    "start": "webpack serve --open",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "game",
+    "typescript",
+    "webpack"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "typescript": "^4.5.0",
+    "webpack": "^5.0.0",
+    "webpack-cli": "^4.0.0",
+    "webpack-dev-server": "^3.0.0"
+  },
+  "devDependencies": {
+    "ts-loader": "^9.0.0"
+  }
+}

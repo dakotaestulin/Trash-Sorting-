@@ -1,0 +1,27 @@
+{
+  "name": "trash-sorter-game",
+  "version": "1.0.0",
+  "description": "A game where players sort different types of garbage into corresponding trash cans.",
+  "main": "src/main.ts",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "typescript": "^4.5.0",
+    "vite": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^16.0.0",
+    "ts-loader": "^9.2.0"
+  },
+  "keywords": [
+    "game",
+    "typescript",
+    "sorting",
+    "garbage"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
